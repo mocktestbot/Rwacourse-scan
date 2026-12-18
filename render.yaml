@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: rwa-hybrid-pro-v5
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.10.13"
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_OVERFLOW_URI
+        value: ""
+      - key: ADMIN_IDS
+        sync: false
+      - key: ADMIN_PIN
+        value: "123456"
+      - key: PUBLIC_URL
+        value: "https://your-app.onrender.com"

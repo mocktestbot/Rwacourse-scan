@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pyrogram==2.0.106
+tgcrypto
+aiohttp
+motor
+dnspython
+psutil
